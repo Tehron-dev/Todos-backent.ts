@@ -1,0 +1,24 @@
+{
+  "name": "exam",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "scripts": {
+    "start:dev": "ts-node-dev --respawn src/server.ts",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/config": "^3.3.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.3.0",
+    "ts-node-dev": "^2.0.0"
+  },
+  "dependencies": {
+    "config": "^4.3.0",
+    "dotenv": "^17.3.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
